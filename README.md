@@ -1,67 +1,171 @@
 # Jira-Board
 
-**Resume line:** Jira practice board — sample incident queue (priority, status, close notes)
+**Public lab:** Jira practice board — sample help-desk incident queue  
+**Owner:** Oleg Perchatkin (`arthurperch`)  
+**Status:** v1 scaffold — complete board + screenshots before resume link  
 
-## What this is
-v1 lab: a **Jira-only** help-desk style board with sample incidents.
-Use this if you want a simple Jira proof before the full osTicket compare (`ITSM-incidentqueue`).
+---
 
-## Status
-TEMPLATE — complete board + screenshots, then push as `Jira-Board`.
+## Resume one-liner (when complete)
 
-## Resume one-liner (when done)
+```
 Jira practice board: sample incident queue (priority, status, close notes)
-
-## Setup
-1. Free Jira: https://www.atlassian.com/software/jira/free
-2. Create project: `Help Desk Lab` (Kanban or JSM if available)
-3. Columns (example): `To Do` · `In Progress` · `Waiting` · `Done`
-4. Create issues INC-1…INC-5 (see `tickets/`)
-5. For each: set **priority**, move **status**, add **close notes**
-6. Screenshots → `screenshots/`
-
-## Sample issues
-| Key | Summary | Priority |
-|-----|---------|----------|
-| HD-1 | Cannot sign in | Highest |
-| HD-2 | VPN failed | High |
-| HD-3 | Email down | Medium |
-| HD-4 | Slow laptop | Medium |
-| HD-5 | Folder access request | Low |
-
-## Screenshot names
-```
-screenshots/jira-board-overview.png
-screenshots/jira-issue-open.png
-screenshots/jira-priority.png
-screenshots/jira-status-progress.png
-screenshots/jira-close-notes.png
-screenshots/jira-done-column.png
 ```
 
-## Close-note template
+---
+
+## Why this lab exists
+
+Many JDs say **Jira** specifically. This is a focused Jira-only board so you can demo:
+
+- backlog / board columns  
+- priority  
+- status transitions  
+- close notes a next tech can trust  
+
+If you also finish `ITSM-incidentqueue`, you may list **only ITSM** on the resume and keep this repo as extra proof.
+
+---
+
+## What you will prove
+
+| Skill | Evidence |
+|--------|----------|
+| Jira project/board setup | Board overview screenshot |
+| Priority | Highest → Low on sample issues |
+| Status workflow | To Do → In Progress → Done |
+| Documentation | Close notes on resolved issues |
+| Help-desk framing | Ticket titles match real desk work |
+
+---
+
+## Prerequisites
+
+1. Jira Cloud free: https://www.atlassian.com/software/jira/free  
+2. Optional: Jira Service Management free if available  
+3. ~30–60 minutes + screenshots  
+
+---
+
+## Exact setup steps
+
+### 1. Create the site/project
+1. Go to Atlassian → create/open Jira  
+2. Create project named **Help Desk Lab**  
+3. Type: Kanban (or JSM request queue if using Service Management)  
+
+### 2. Configure board columns
+Suggested columns:
+
+| Column | Meaning |
+|--------|---------|
+| To Do | New / triage |
+| In Progress | Actively working |
+| Waiting | User or vendor |
+| Done | Resolved / closed |
+
+### 3. Create sample issues
+
+Use keys as Jira assigns them; track locally as HD-1…HD-5:
+
+| Local ID | Summary | Priority | Type idea |
+|----------|---------|----------|-----------|
+| HD-1 | Cannot sign in | Highest | Incident |
+| HD-2 | VPN connection failed | High | Incident |
+| HD-3 | Email not sending | Medium | Incident |
+| HD-4 | Laptop running slow | Medium | Incident |
+| HD-5 | Request access to shared folder | Low | Service request |
+
+### 4. Work each issue end-to-end
+For each HD:
+
+1. Open issue → set **Priority**  
+2. Move to **In Progress**  
+3. Add **Work note** (checks performed)  
+4. Add **Close notes** using template below  
+5. Move to **Done**  
+6. Fill matching file under `tickets/`  
+
+### 5. Screenshots (required)
+
+Save under `screenshots/`:
+
+```
+jira-board-overview.png
+jira-issue-open.png
+jira-priority.png
+jira-status-progress.png
+jira-close-notes.png
+jira-done-column.png
+```
+
+Blur emails and real account names.
+
+---
+
+## Close-notes template
+
 ```
 Root cause:
 What I did:
 User confirmed:
+Follow-up:
 ```
 
-## Push
-```bash
-cd Jira-Board
-git init
-git add .
-git commit -m "v1: Jira practice board scaffold"
-git branch -M main
-git remote add origin https://github.com/arthurperch/Jira-Board.git
-git push -u origin main
+---
+
+## Work-note examples (copy/adapt)
+
+**HD-1 sign-in**
+```
+Checked account enabled status, recent sign-in errors, and password reset path.
+Verified user could sign in after reset. No MFA device lock found in lab.
 ```
 
-## Done when
-- [ ] Board with 5 issues
-- [ ] Priority + status + close notes visible
-- [ ] Screenshots committed
-- [ ] Public repo
+**HD-2 VPN**
+```
+Confirmed client config, DNS reachability, and gateway path in lab notes.
+User reconnected after profile repair. Documented steps for next tech.
+```
 
-## Note
-When `ITSM-incidentqueue` is done, you can keep this repo as Jira-only proof or point resume at ITSM only (avoid listing both if redundant).
+---
+
+## Folder layout
+
+```
+Jira-Board/
+  README.md
+  tickets/HD-1.md … HD-5.md
+  screenshots/
+```
+
+---
+
+## Definition of done
+
+- [ ] Project + board exist  
+- [ ] 5 issues with priority  
+- [ ] Status moves visible  
+- [ ] Close notes on completed issues  
+- [ ] All screenshots committed  
+- [ ] README status → **COMPLETE**  
+- [ ] Public repo linked from resume only after complete  
+
+---
+
+## Related repo
+
+- Full osTicket + Jira compare: [`ITSM-incidentqueue`](https://github.com/arthurperch/ITSM-incidentqueue)
+
+---
+
+## Links
+
+- Jira free: https://www.atlassian.com/software/jira/free  
+- Atlassian Jira guides: https://www.atlassian.com/software/jira/guides  
+
+---
+
+## License
+
+Portfolio lab docs. Lab data only. No warranty.
